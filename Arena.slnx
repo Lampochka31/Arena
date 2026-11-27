@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Arena.vcxproj" Id="b221cbc5-a1b2-4afc-b667-d1d7f5896441" />
+</Solution>
